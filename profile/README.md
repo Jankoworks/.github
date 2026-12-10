@@ -4,7 +4,7 @@
 
 Jesteśmy małym zespołem deweloperskim z **Jankowa** niedaleko Gdańska w Polsce. Łączymy nostalgię dawnych gier mobilnych i internetowych memów z nowoczesną technologią, od projektów na Robloxie po przeglądarkowe strzelanki 3D.
 
-[🎮 Zagraj w CYBX](https://cybx.pl) · [💻 Zobacz projekt](https://github.com/JankowoDevelopment/cybx) · [🐾 Grupa Roblox (311370496)](https://www.roblox.com/communities/311370496/Jankoworks)
+[🎮 Zagraj w CYBX](https://cybx.pl) · [💻 Zobacz projekt](https://github.com/JankowoDevelopment/cybx) · [🐾 Grupa Roblox](https://www.roblox.com/communities/311370496/Jankoworks)
 
 ## 🚀 Czym się zajmujemy?
 
