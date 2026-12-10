@@ -48,7 +48,7 @@ Budujemy **CYBX** — dynamiczną, cyberpunkową strzelankę 3D działającą w 
 
 ## 👥 Grupa Roblox i współpraca
 
-Dołącz do grupy **Jankoworks** na Robloxie ([ID: 311370496](https://www.roblox.com/communities/311370496/Jankoworks)), aby:
+Dołącz do grupy **Jankoworks** na Robloxie ([Grupa](https://www.roblox.com/communities/311370496/Jankoworks)), aby:
 
 * Odblokować unikalne bonusy i odznaki w grze
 
@@ -66,7 +66,7 @@ Przynajmniej w naszym lore — w prawdziwym życiu wolimy bombardować graczy ef
 
 ## 📍 Linki i tożsamość
 
-* **Grupa Roblox:** [Jankoworks (311370496)](https://www.roblox.com/communities/311370496/Jankoworks)
+* **Grupa Roblox:** [Jankoworks](https://www.roblox.com/communities/311370496/Jankoworks)
 
 * **Projekty przeglądarkowe:** [cybx.pl](https://cybx.pl) · [github.com/JankowoDevelopment/cybx](https://github.com/JankowoDevelopment/cybx)
 
